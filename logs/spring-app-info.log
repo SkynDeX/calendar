@@ -1,0 +1,1347 @@
+2025-07-24 11:22:47 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 11752 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-24 11:22:47 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-24 11:22:49 INFO  [CalendarApplication] - Started CalendarApplication in 2.35 seconds (process running for 3.021)
+2025-07-24 11:23:10 INFO  [HomeController] - INFO: home()
+2025-07-24 13:40:01 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 2008 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-24 13:40:01 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-24 13:41:18 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 13736 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-24 13:41:18 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-24 13:41:20 INFO  [CalendarApplication] - Started CalendarApplication in 2.519 seconds (process running for 3.176)
+2025-07-24 13:41:21 INFO  [HomeController] - INFO: home()
+2025-07-24 13:41:25 INFO  [HomeController] - INFO: home()
+2025-07-24 13:44:19 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 15156 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-24 13:44:19 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-24 13:44:21 INFO  [CalendarApplication] - Started CalendarApplication in 2.611 seconds (process running for 3.301)
+2025-07-24 13:44:22 INFO  [HomeController] - INFO: home()
+2025-07-24 13:47:15 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 19560 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-24 13:47:15 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-24 13:47:17 INFO  [CalendarApplication] - Started CalendarApplication in 2.593 seconds (process running for 3.277)
+2025-07-24 13:47:18 INFO  [HomeController] - INFO: home()
+2025-07-24 14:05:36 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 4732 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-24 14:05:36 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-24 14:05:38 INFO  [CalendarApplication] - Started CalendarApplication in 2.482 seconds (process running for 3.185)
+2025-07-24 14:05:54 INFO  [HomeController] - INFO: home()
+2025-07-24 14:13:18 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 564 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-24 14:13:18 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-24 14:13:20 INFO  [CalendarApplication] - Started CalendarApplication in 2.519 seconds (process running for 3.18)
+2025-07-24 14:13:22 INFO  [HomeController] - INFO: home()
+2025-07-24 16:08:19 INFO  [CalendarApplicationTests] - Starting CalendarApplicationTests using Java 21.0.7 with PID 21424 (started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-24 16:08:19 INFO  [CalendarApplicationTests] - No active profile set, falling back to 1 default profile: "default"
+2025-07-24 16:09:29 INFO  [CalendarApplicationTests] - Starting CalendarApplicationTests using Java 21.0.7 with PID 9800 (started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-24 16:09:29 INFO  [CalendarApplicationTests] - No active profile set, falling back to 1 default profile: "default"
+2025-07-24 16:09:34 INFO  [CalendarApplicationTests] - Started CalendarApplicationTests in 5.134 seconds (process running for 6.772)
+2025-07-24 16:09:40 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 10632 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-24 16:09:40 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-24 16:09:45 INFO  [CalendarApplication] - Started CalendarApplication in 4.769 seconds (process running for 5.525)
+2025-07-24 16:09:51 INFO  [HomeController] - INFO: home()
+2025-07-24 16:10:11 INFO  [MemberService] - isMember: true
+2025-07-24 16:19:47 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 11512 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-24 16:19:47 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-24 16:19:52 INFO  [CalendarApplication] - Started CalendarApplication in 4.697 seconds (process running for 5.439)
+2025-07-24 16:20:25 INFO  [HomeController] - INFO: home()
+2025-07-24 16:21:49 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 4972 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-24 16:21:49 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-24 16:21:53 INFO  [CalendarApplication] - Started CalendarApplication in 5.216 seconds (process running for 5.989)
+2025-07-24 17:05:11 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 2316 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-24 17:05:11 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-24 17:05:16 INFO  [CalendarApplication] - Started CalendarApplication in 5.103 seconds (process running for 5.824)
+2025-07-24 17:05:16 INFO  [HomeController] - INFO: home()
+2025-07-24 17:05:29 INFO  [MemberService] - MEMBER LOGIN SUCCESS!!
+2025-07-25 10:40:42 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 18652 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-25 10:40:42 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-25 10:40:48 INFO  [CalendarApplication] - Started CalendarApplication in 6.225 seconds (process running for 7.013)
+2025-07-25 10:42:20 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 20852 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-25 10:42:20 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-25 10:42:24 INFO  [CalendarApplication] - Started CalendarApplication in 4.702 seconds (process running for 5.394)
+2025-07-25 10:47:50 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 18048 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-25 10:47:50 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-25 10:47:55 INFO  [CalendarApplication] - Started CalendarApplication in 5.327 seconds (process running for 6.063)
+2025-07-25 10:49:49 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 10568 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-25 10:49:49 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-25 10:49:53 INFO  [CalendarApplication] - Started CalendarApplication in 4.843 seconds (process running for 5.549)
+2025-07-28 11:57:33 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 14432 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-28 11:57:34 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-28 11:57:39 INFO  [CalendarApplication] - Started CalendarApplication in 6.231 seconds (process running for 7.019)
+2025-07-28 11:57:51 INFO  [HomeController] - INFO: home()
+2025-07-28 11:58:34 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 21088 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-28 11:58:34 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-28 11:58:39 INFO  [CalendarApplication] - Started CalendarApplication in 5.651 seconds (process running for 6.399)
+2025-07-28 11:58:52 INFO  [HomeController] - INFO: home()
+2025-07-28 11:58:52 INFO  [HomeController] - INFO: home()
+2025-07-28 11:58:53 INFO  [HomeController] - INFO: home()
+2025-07-28 11:59:38 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-07-28 11:59:38 INFO  [SecurityConfig] - signin failureHandler()
+2025-07-28 12:00:58 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 2728 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-28 12:00:58 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-28 12:01:03 INFO  [CalendarApplication] - Started CalendarApplication in 5.178 seconds (process running for 5.921)
+2025-07-28 12:01:08 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-07-28 12:01:08 INFO  [SecurityConfig] - signin failureHandler()
+2025-07-28 12:05:25 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 10844 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-28 12:05:25 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-28 12:05:29 INFO  [CalendarApplication] - Started CalendarApplication in 4.928 seconds (process running for 5.677)
+2025-07-28 12:06:02 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-07-28 12:06:02 INFO  [SecurityConfig] - signin failureHandler()
+2025-07-28 12:06:44 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 15808 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-28 12:06:44 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-28 12:06:49 INFO  [CalendarApplication] - Started CalendarApplication in 5.783 seconds (process running for 6.77)
+2025-07-28 12:06:50 INFO  [HomeController] - INFO: home()
+2025-07-28 12:06:56 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-07-28 12:08:39 INFO  [SecurityConfig] - signin failureHandler()
+2025-07-28 12:10:07 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 14120 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-28 12:10:07 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-28 12:10:13 INFO  [CalendarApplication] - Started CalendarApplication in 5.778 seconds (process running for 6.631)
+2025-07-28 12:10:19 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-07-28 12:10:35 INFO  [SecurityConfig] - signin failureHandler()
+2025-07-28 12:11:07 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-07-28 12:11:30 INFO  [SecurityConfig] - signin failureHandler()
+2025-07-28 12:11:41 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-07-28 12:11:48 INFO  [SecurityConfig] - signin failureHandler()
+2025-07-28 12:15:20 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 12396 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-28 12:15:20 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-28 12:15:26 INFO  [CalendarApplication] - Started CalendarApplication in 5.705 seconds (process running for 6.596)
+2025-07-28 12:15:33 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-07-28 12:15:33 INFO  [SecurityConfig] - signin failureHandler()
+2025-07-28 12:15:33 INFO  [MemberController] - signinResult
+2025-07-28 12:16:36 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 2156 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-28 12:16:36 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-28 12:16:41 INFO  [CalendarApplication] - Started CalendarApplication in 5.951 seconds (process running for 7.033)
+2025-07-28 12:16:49 INFO  [HomeController] - INFO: home()
+2025-07-28 12:16:55 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-07-28 12:16:55 INFO  [SecurityConfig] - signin failureHandler()
+2025-07-28 12:16:55 INFO  [MemberController] - signinResult
+2025-07-28 12:19:08 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 6636 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-28 12:19:08 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-28 12:19:13 INFO  [CalendarApplication] - Started CalendarApplication in 5.376 seconds (process running for 6.143)
+2025-07-28 12:19:14 INFO  [HomeController] - INFO: home()
+2025-07-28 12:19:35 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-07-28 12:19:35 INFO  [SecurityConfig] - signin successHandler()
+2025-07-28 12:19:35 INFO  [MemberController] - signinResult
+2025-07-28 12:19:51 INFO  [SecurityConfig] - logoutSuccessHandler()
+2025-07-28 12:19:51 INFO  [HomeController] - INFO: home()
+2025-07-28 12:19:55 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-07-28 12:19:55 INFO  [SecurityConfig] - signin failureHandler()
+2025-07-28 12:19:55 INFO  [MemberController] - signinResult
+2025-07-28 14:54:20 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 18816 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-28 14:54:20 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-28 14:54:25 INFO  [CalendarApplication] - Started CalendarApplication in 5.347 seconds (process running for 6.134)
+2025-07-28 14:54:32 INFO  [HomeController] - INFO: home()
+2025-07-30 11:21:08 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 2988 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-30 11:21:08 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-30 11:21:12 INFO  [CalendarApplication] - Started CalendarApplication in 5.167 seconds (process running for 5.87)
+2025-07-30 11:21:12 INFO  [HomeController] - INFO: home()
+2025-07-30 14:04:38 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-07-30 14:04:38 INFO  [SecurityConfig] - signin failureHandler()
+2025-07-30 14:04:38 INFO  [MemberController] - signinResult
+2025-07-30 15:14:20 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 19896 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-30 15:14:20 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-31 09:39:24 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 5604 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-31 09:39:25 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-31 09:39:33 INFO  [CalendarApplication] - Started CalendarApplication in 9.376 seconds (process running for 10.439)
+2025-07-31 09:39:40 INFO  [HomeController] - INFO: home()
+2025-07-31 09:39:43 INFO  [HomeController] - INFO: home()
+2025-07-31 09:40:20 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-07-31 09:40:20 INFO  [SecurityConfig] - signin failureHandler()
+2025-07-31 09:40:20 INFO  [MemberController] - signinResult
+2025-07-31 09:40:25 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-07-31 09:40:25 INFO  [SecurityConfig] - signin successHandler()
+2025-07-31 09:40:25 INFO  [MemberController] - signinResult
+2025-07-31 09:40:31 INFO  [MemberController] - signinResult
+2025-07-31 10:02:59 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 21168 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-31 10:02:59 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-31 10:03:04 INFO  [CalendarApplication] - Started CalendarApplication in 5.055 seconds (process running for 5.762)
+2025-07-31 10:04:13 INFO  [SecurityConfig] - logoutSuccessHandler()
+2025-07-31 10:04:13 INFO  [HomeController] - INFO: home()
+2025-07-31 10:04:17 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-07-31 10:04:17 INFO  [SecurityConfig] - signin successHandler()
+2025-07-31 10:04:17 INFO  [MemberController] - signinResult
+2025-07-31 10:04:54 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 1932 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-31 10:04:54 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-31 10:04:58 INFO  [CalendarApplication] - Started CalendarApplication in 5.12 seconds (process running for 5.813)
+2025-07-31 10:05:54 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-07-31 10:05:54 INFO  [SecurityConfig] - signin successHandler()
+2025-07-31 10:05:54 INFO  [MemberController] - signinResult
+2025-07-31 10:05:55 INFO  [PlannerController] - home()
+2025-07-31 10:10:03 INFO  [PlannerController] - home()
+2025-07-31 10:10:12 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 16072 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-31 10:10:12 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-31 10:10:17 INFO  [CalendarApplication] - Started CalendarApplication in 5.258 seconds (process running for 5.987)
+2025-07-31 10:11:26 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-07-31 10:11:26 INFO  [SecurityConfig] - signin successHandler()
+2025-07-31 10:11:26 INFO  [MemberController] - signinResult
+2025-07-31 10:12:14 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-07-31 10:12:14 INFO  [SecurityConfig] - signin failureHandler()
+2025-07-31 10:12:14 INFO  [MemberController] - signinResult
+2025-07-31 10:12:18 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-07-31 10:12:18 INFO  [SecurityConfig] - signin failureHandler()
+2025-07-31 10:12:18 INFO  [MemberController] - signinResult
+2025-07-31 10:12:21 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-07-31 10:12:21 INFO  [SecurityConfig] - signin failureHandler()
+2025-07-31 10:12:21 INFO  [MemberController] - signinResult
+2025-07-31 10:12:27 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-07-31 10:12:27 INFO  [SecurityConfig] - signin successHandler()
+2025-07-31 10:12:27 INFO  [MemberController] - signinResult
+2025-07-31 10:14:01 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 22304 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-31 10:14:01 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-31 10:14:06 INFO  [CalendarApplication] - Started CalendarApplication in 5.225 seconds (process running for 5.965)
+2025-07-31 10:14:47 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-07-31 10:14:47 INFO  [SecurityConfig] - signin successHandler()
+2025-07-31 10:14:47 INFO  [MemberController] - signinResult
+2025-07-31 10:14:48 INFO  [PlannerController] - home()
+2025-07-31 10:15:08 INFO  [SecurityConfig] - logoutSuccessHandler()
+2025-07-31 10:15:08 INFO  [HomeController] - INFO: home()
+2025-07-31 10:15:14 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-07-31 10:15:14 INFO  [SecurityConfig] - signin successHandler()
+2025-07-31 10:15:14 INFO  [MemberController] - signinResult
+2025-07-31 10:15:14 INFO  [PlannerController] - home()
+2025-07-31 10:15:24 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 18704 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-31 10:15:24 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-31 10:15:29 INFO  [CalendarApplication] - Started CalendarApplication in 4.821 seconds (process running for 5.526)
+2025-07-31 10:15:40 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-07-31 10:15:40 INFO  [SecurityConfig] - signin successHandler()
+2025-07-31 10:15:40 INFO  [MemberController] - signinResult
+2025-07-31 10:15:46 INFO  [SecurityConfig] - logoutSuccessHandler()
+2025-07-31 10:15:46 INFO  [HomeController] - INFO: home()
+2025-07-31 10:15:49 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-07-31 10:15:49 INFO  [SecurityConfig] - signin failureHandler()
+2025-07-31 10:15:49 INFO  [MemberController] - signinResult
+2025-07-31 10:15:52 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-07-31 10:15:52 INFO  [SecurityConfig] - signin successHandler()
+2025-07-31 10:15:52 INFO  [MemberController] - signinResult
+2025-07-31 10:31:52 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 20868 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-31 10:31:52 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-31 10:31:57 INFO  [CalendarApplication] - Started CalendarApplication in 4.947 seconds (process running for 5.715)
+2025-07-31 10:38:14 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 13536 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-31 10:38:14 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-31 10:38:19 INFO  [CalendarApplication] - Started CalendarApplication in 5.134 seconds (process running for 5.903)
+2025-07-31 10:42:01 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 16680 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-31 10:42:01 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-31 10:42:06 INFO  [CalendarApplication] - Started CalendarApplication in 5.116 seconds (process running for 5.838)
+2025-07-31 10:42:18 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-07-31 10:42:18 INFO  [SecurityConfig] - signin successHandler()
+2025-07-31 10:42:18 INFO  [MemberController] - signinResult
+2025-07-31 10:42:20 INFO  [PlannerController] - home()
+2025-07-31 10:42:24 INFO  [SecurityConfig] - logoutSuccessHandler()
+2025-07-31 10:42:24 INFO  [HomeController] - INFO: home()
+2025-07-31 10:42:27 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-07-31 10:42:27 INFO  [SecurityConfig] - signin failureHandler()
+2025-07-31 10:42:27 INFO  [MemberController] - signinResult
+2025-07-31 10:42:31 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-07-31 10:42:31 INFO  [SecurityConfig] - signin successHandler()
+2025-07-31 10:42:31 INFO  [MemberController] - signinResult
+2025-07-31 10:42:31 INFO  [PlannerController] - home()
+2025-07-31 10:43:05 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 19080 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-31 10:43:05 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-31 10:43:10 INFO  [CalendarApplication] - Started CalendarApplication in 5.13 seconds (process running for 5.831)
+2025-07-31 10:43:11 INFO  [SecurityConfig] - logoutSuccessHandler()
+2025-07-31 10:43:11 INFO  [HomeController] - INFO: home()
+2025-07-31 10:43:15 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-07-31 10:43:15 INFO  [SecurityConfig] - signin successHandler()
+2025-07-31 10:43:15 INFO  [MemberController] - signinResult
+2025-07-31 10:43:16 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:43:16 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:43:16 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:43:16 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:43:16 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:43:16 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:43:16 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:43:16 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:43:16 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:43:16 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:43:16 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:43:16 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:43:16 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:43:16 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:43:16 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:43:16 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:43:16 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:43:16 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:43:16 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:43:16 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:43:17 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:43:17 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:43:17 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:43:17 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:43:17 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:43:17 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:43:17 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:43:17 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:43:17 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:43:17 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:43:17 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:43:17 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:43:17 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:43:17 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:43:17 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:43:17 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:43:17 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:43:17 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:43:17 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:43:17 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:43:21 INFO  [SecurityConfig] - logoutSuccessHandler()
+2025-07-31 10:43:21 INFO  [HomeController] - INFO: home()
+2025-07-31 10:43:23 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-07-31 10:43:23 INFO  [SecurityConfig] - signin successHandler()
+2025-07-31 10:43:23 INFO  [MemberController] - signinResult
+2025-07-31 10:43:24 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:43:24 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:43:24 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:43:24 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:43:24 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:43:24 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:43:24 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:43:24 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:43:24 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:43:24 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:43:24 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:43:24 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:43:24 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:43:24 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:43:24 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:43:24 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:43:24 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:43:24 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:43:24 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:43:24 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:43:25 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:43:25 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:43:25 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:43:25 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:43:25 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:43:25 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:43:25 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:43:25 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:43:25 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:43:25 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:43:25 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:43:25 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:43:25 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:43:25 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:43:25 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:43:25 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:43:25 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:43:25 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:43:25 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:43:25 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:45:34 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 18308 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-31 10:45:34 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-31 10:45:39 INFO  [CalendarApplication] - Started CalendarApplication in 5.044 seconds (process running for 5.806)
+2025-07-31 10:46:03 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-07-31 10:46:03 INFO  [SecurityConfig] - signin successHandler()
+2025-07-31 10:46:03 INFO  [MemberController] - signinResult
+2025-07-31 10:46:04 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:04 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:04 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:04 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:04 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:04 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:04 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:04 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:04 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:04 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:04 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:04 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:04 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:04 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:04 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:04 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:04 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:04 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:04 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:04 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:05 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:05 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:05 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:05 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:05 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:05 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:05 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:05 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:05 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:05 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:05 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:05 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:05 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:05 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:05 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:05 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:05 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:05 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:05 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:05 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:12 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 18552 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-31 10:46:12 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-31 10:46:17 INFO  [CalendarApplication] - Started CalendarApplication in 5.054 seconds (process running for 5.792)
+2025-07-31 10:46:17 INFO  [HomeController] - INFO: home()
+2025-07-31 10:46:21 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-07-31 10:46:21 INFO  [SecurityConfig] - signin successHandler()
+2025-07-31 10:46:21 INFO  [MemberController] - signinResult
+2025-07-31 10:46:22 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:22 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:22 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:22 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:22 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:22 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:22 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:22 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:22 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:22 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:22 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:22 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:22 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:22 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:22 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:22 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:22 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:22 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:22 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:22 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:23 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:23 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:24 INFO  [SecurityConfig] - logoutSuccessHandler()
+2025-07-31 10:46:24 INFO  [HomeController] - INFO: home()
+2025-07-31 10:46:28 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-07-31 10:46:28 INFO  [SecurityConfig] - signin successHandler()
+2025-07-31 10:46:28 INFO  [MemberController] - signinResult
+2025-07-31 10:46:29 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:29 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:29 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:29 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:29 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:29 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:29 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:29 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:29 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:29 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:29 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:29 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:29 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:29 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:29 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:29 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:29 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:29 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:29 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:29 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:30 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:30 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:30 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:30 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:30 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:30 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:30 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:30 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:30 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:30 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:30 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:30 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:30 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:30 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:30 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:30 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:30 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:30 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:30 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:46:30 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:48:35 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 9252 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-31 10:48:35 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-31 10:48:40 INFO  [CalendarApplication] - Started CalendarApplication in 5.025 seconds (process running for 5.742)
+2025-07-31 10:48:42 INFO  [HomeController] - INFO: home()
+2025-07-31 10:48:47 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-07-31 10:48:47 INFO  [SecurityConfig] - signin successHandler()
+2025-07-31 10:48:47 INFO  [MemberController] - signinResult
+2025-07-31 10:48:48 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:48:48 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:48:48 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:48:48 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:48:48 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:48:48 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:48:48 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:48:48 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:48:48 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:48:48 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:48:48 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:48:48 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:48:48 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:48:48 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:48:48 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:48:48 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:48:48 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:48:48 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:48:48 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:48:48 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:48:49 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:48:49 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:48:49 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:48:49 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:48:49 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:48:49 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:48:49 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:48:49 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:48:49 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:48:49 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:48:49 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:48:49 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:48:49 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:48:49 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:48:49 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:48:49 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:48:49 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:48:49 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:48:49 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:48:49 INFO  [MemberAccessDeniedHandler] - handle()
+2025-07-31 10:48:50 INFO  [SecurityConfig] - logoutSuccessHandler()
+2025-07-31 10:48:50 INFO  [HomeController] - INFO: home()
+2025-07-31 10:48:53 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-07-31 10:48:53 INFO  [SecurityConfig] - signin successHandler()
+2025-07-31 10:48:53 INFO  [MemberController] - signinResult
+2025-07-31 10:48:54 INFO  [PlannerController] - home()
+2025-07-31 10:58:04 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 2316 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-31 10:58:04 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-31 10:58:08 INFO  [CalendarApplication] - Started CalendarApplication in 5.081 seconds (process running for 5.787)
+2025-07-31 10:58:33 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-07-31 10:58:33 INFO  [SecurityConfig] - signin successHandler()
+2025-07-31 10:58:33 INFO  [MemberController] - signinResult
+2025-07-31 10:58:34 INFO  [PlannerController] - home()
+2025-07-31 11:02:08 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 18660 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-31 11:02:08 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-31 11:02:13 INFO  [CalendarApplication] - Started CalendarApplication in 5.601 seconds (process running for 6.321)
+2025-07-31 11:02:19 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-07-31 11:02:19 INFO  [SecurityConfig] - signin successHandler()
+2025-07-31 11:02:19 INFO  [MemberController] - signinResult
+2025-07-31 11:02:23 INFO  [PlannerController] - home()
+2025-07-31 11:03:16 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 13932 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-31 11:03:16 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-31 11:03:21 INFO  [CalendarApplication] - Started CalendarApplication in 4.95 seconds (process running for 5.661)
+2025-07-31 11:03:39 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-07-31 11:03:40 INFO  [SecurityConfig] - signin successHandler()
+2025-07-31 11:03:40 INFO  [MemberController] - signinResult
+2025-07-31 11:03:41 INFO  [PlannerController] - home()
+2025-07-31 11:05:01 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 13640 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-31 11:05:01 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-31 11:05:06 INFO  [CalendarApplication] - Started CalendarApplication in 5.157 seconds (process running for 5.896)
+2025-07-31 11:05:10 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-07-31 11:05:11 INFO  [SecurityConfig] - signin successHandler()
+2025-07-31 11:05:11 INFO  [MemberController] - signinResult
+2025-07-31 11:05:12 INFO  [PlannerController] - home()
+2025-07-31 11:08:31 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 11472 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-31 11:08:31 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-31 11:08:36 INFO  [CalendarApplication] - Started CalendarApplication in 5.16 seconds (process running for 5.846)
+2025-07-31 11:08:48 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-07-31 11:08:48 INFO  [SecurityConfig] - signin successHandler()
+2025-07-31 11:08:48 INFO  [MemberController] - signinResult
+2025-07-31 11:08:48 INFO  [PlannerController] - home()
+2025-07-31 11:21:51 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 15672 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-31 11:21:51 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-31 11:21:56 INFO  [CalendarApplication] - Started CalendarApplication in 5.038 seconds (process running for 5.783)
+2025-07-31 11:22:05 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-07-31 11:22:05 INFO  [SecurityConfig] - signin successHandler()
+2025-07-31 11:22:06 INFO  [MemberController] - signinResult
+2025-07-31 11:22:07 INFO  [PlannerController] - home()
+2025-07-31 11:22:27 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 14088 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-31 11:22:27 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-31 11:22:32 INFO  [CalendarApplication] - Started CalendarApplication in 4.969 seconds (process running for 5.667)
+2025-07-31 11:22:50 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 19148 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-31 11:22:50 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-31 11:22:54 INFO  [CalendarApplication] - Started CalendarApplication in 4.952 seconds (process running for 5.658)
+2025-07-31 11:23:01 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-07-31 11:23:01 INFO  [SecurityConfig] - signin successHandler()
+2025-07-31 11:23:01 INFO  [MemberController] - signinResult
+2025-07-31 11:23:02 INFO  [PlannerController] - home()
+2025-07-31 11:23:26 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 9788 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-31 11:23:26 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-31 11:23:30 INFO  [CalendarApplication] - Started CalendarApplication in 4.907 seconds (process running for 5.594)
+2025-07-31 11:33:48 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-07-31 11:33:48 INFO  [SecurityConfig] - signin successHandler()
+2025-07-31 11:33:48 INFO  [MemberController] - signinResult
+2025-07-31 11:33:49 INFO  [PlannerController] - home()
+2025-07-31 11:45:14 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 14756 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-31 11:45:14 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-31 11:45:19 INFO  [CalendarApplication] - Started CalendarApplication in 5.463 seconds (process running for 6.227)
+2025-07-31 11:45:29 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-07-31 11:45:30 INFO  [SecurityConfig] - signin successHandler()
+2025-07-31 11:45:30 INFO  [MemberController] - signinResult
+2025-07-31 11:45:30 INFO  [PlannerController] - home()
+2025-07-31 11:51:26 INFO  [PlannerController] - home()
+2025-07-31 11:51:29 INFO  [PlannerController] - home()
+2025-07-31 11:51:29 INFO  [PlannerController] - home()
+2025-07-31 11:51:30 INFO  [PlannerController] - home()
+2025-07-31 11:51:33 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 14756 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-31 11:51:34 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-31 11:51:34 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 15768 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-31 11:51:34 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-31 11:51:34 INFO  [CalendarApplication] - Started CalendarApplication in 1.055 seconds (process running for 381.819)
+2025-07-31 11:51:38 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 22416 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-31 11:51:38 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-31 11:51:39 INFO  [PlannerController] - home()
+2025-07-31 11:51:41 INFO  [PlannerController] - home()
+2025-07-31 11:51:41 INFO  [PlannerController] - home()
+2025-07-31 11:51:41 INFO  [PlannerController] - home()
+2025-07-31 11:51:42 INFO  [PlannerController] - home()
+2025-07-31 11:52:27 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 21620 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-31 11:52:27 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-31 11:52:32 INFO  [CalendarApplication] - Started CalendarApplication in 5.07 seconds (process running for 5.759)
+2025-07-31 11:52:46 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-07-31 11:52:46 INFO  [SecurityConfig] - signin successHandler()
+2025-07-31 11:52:46 INFO  [MemberController] - signinResult
+2025-07-31 11:52:47 INFO  [PlannerController] - home()
+2025-07-31 11:53:03 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 8304 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-31 11:53:03 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-31 11:53:08 INFO  [CalendarApplication] - Started CalendarApplication in 5.167 seconds (process running for 5.87)
+2025-07-31 11:55:02 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 9128 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-31 11:55:02 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-31 11:55:07 INFO  [CalendarApplication] - Started CalendarApplication in 5.495 seconds (process running for 6.25)
+2025-07-31 11:55:21 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-07-31 11:55:21 INFO  [SecurityConfig] - signin successHandler()
+2025-07-31 11:55:21 INFO  [MemberController] - signinResult
+2025-07-31 11:55:21 INFO  [PlannerController] - home()
+2025-07-31 13:44:59 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 2108 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-31 13:44:59 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-31 13:45:03 INFO  [CalendarApplication] - Started CalendarApplication in 5.116 seconds (process running for 5.816)
+2025-07-31 13:45:15 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-07-31 13:45:15 INFO  [SecurityConfig] - signin successHandler()
+2025-07-31 13:45:15 INFO  [MemberController] - signinResult
+2025-07-31 13:45:17 INFO  [PlannerController] - home()
+2025-07-31 13:45:39 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 15792 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-31 13:45:39 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-31 13:45:43 INFO  [CalendarApplication] - Started CalendarApplication in 4.863 seconds (process running for 5.545)
+2025-07-31 13:45:55 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-07-31 13:45:56 INFO  [SecurityConfig] - signin successHandler()
+2025-07-31 13:45:56 INFO  [MemberController] - signinResult
+2025-07-31 13:45:57 INFO  [PlannerController] - home()
+2025-07-31 13:46:29 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 9160 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-31 13:46:29 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-31 13:46:34 INFO  [CalendarApplication] - Started CalendarApplication in 5.26 seconds (process running for 6.017)
+2025-07-31 13:46:38 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-07-31 13:46:39 INFO  [SecurityConfig] - signin successHandler()
+2025-07-31 13:46:39 INFO  [MemberController] - signinResult
+2025-07-31 13:46:39 INFO  [PlannerController] - home()
+2025-07-31 13:47:57 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 12440 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-31 13:47:57 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-31 13:48:01 INFO  [CalendarApplication] - Started CalendarApplication in 5.099 seconds (process running for 5.863)
+2025-07-31 13:48:05 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-07-31 13:48:06 INFO  [SecurityConfig] - signin successHandler()
+2025-07-31 13:48:06 INFO  [MemberController] - signinResult
+2025-07-31 13:48:06 INFO  [PlannerController] - home()
+2025-07-31 13:50:31 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 4948 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-31 13:50:31 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-31 13:50:36 INFO  [CalendarApplication] - Started CalendarApplication in 5.259 seconds (process running for 5.995)
+2025-07-31 13:50:42 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-07-31 13:50:42 INFO  [SecurityConfig] - signin successHandler()
+2025-07-31 13:50:42 INFO  [MemberController] - signinResult
+2025-07-31 13:50:43 INFO  [PlannerController] - home()
+2025-07-31 14:12:04 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 14068 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-31 14:12:04 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-31 14:12:09 INFO  [CalendarApplication] - Started CalendarApplication in 5.05 seconds (process running for 5.764)
+2025-07-31 14:12:20 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-07-31 14:12:20 INFO  [SecurityConfig] - signin successHandler()
+2025-07-31 14:12:20 INFO  [MemberController] - signinResult
+2025-07-31 14:12:21 INFO  [PlannerController] - home()
+2025-07-31 14:12:53 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 9424 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-31 14:12:53 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-31 14:12:58 INFO  [CalendarApplication] - Started CalendarApplication in 5.048 seconds (process running for 5.755)
+2025-07-31 14:13:05 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-07-31 14:13:06 INFO  [SecurityConfig] - signin failureHandler()
+2025-07-31 14:13:06 INFO  [MemberController] - signinResult
+2025-07-31 14:13:08 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-07-31 14:13:08 INFO  [SecurityConfig] - signin successHandler()
+2025-07-31 14:13:08 INFO  [MemberController] - signinResult
+2025-07-31 14:13:09 INFO  [PlannerController] - home()
+2025-07-31 14:15:02 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 1984 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-31 14:15:02 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-31 14:15:07 INFO  [CalendarApplication] - Started CalendarApplication in 4.791 seconds (process running for 5.476)
+2025-07-31 14:15:23 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-07-31 14:15:23 INFO  [SecurityConfig] - signin successHandler()
+2025-07-31 14:15:23 INFO  [MemberController] - signinResult
+2025-07-31 14:15:24 INFO  [PlannerController] - home()
+2025-07-31 14:16:41 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 11468 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-31 14:16:41 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-31 14:16:46 INFO  [CalendarApplication] - Started CalendarApplication in 5.294 seconds (process running for 6.023)
+2025-07-31 14:16:50 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-07-31 14:16:50 INFO  [SecurityConfig] - signin successHandler()
+2025-07-31 14:16:50 INFO  [MemberController] - signinResult
+2025-07-31 14:16:51 INFO  [PlannerController] - home()
+2025-07-31 14:16:58 INFO  [PlannerController] - home()
+2025-07-31 14:19:57 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 19080 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-31 14:19:57 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-31 14:20:02 INFO  [CalendarApplication] - Started CalendarApplication in 5.036 seconds (process running for 5.74)
+2025-07-31 14:20:26 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 9628 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-31 14:20:26 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-31 14:20:30 INFO  [CalendarApplication] - Started CalendarApplication in 4.919 seconds (process running for 5.643)
+2025-07-31 14:20:37 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-07-31 14:20:37 INFO  [SecurityConfig] - signin successHandler()
+2025-07-31 14:20:37 INFO  [MemberController] - signinResult
+2025-07-31 14:20:38 INFO  [PlannerController] - home()
+2025-07-31 14:33:34 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 8856 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-31 14:33:34 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-31 14:33:39 INFO  [CalendarApplication] - Started CalendarApplication in 4.836 seconds (process running for 5.553)
+2025-07-31 14:33:47 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-07-31 14:33:47 INFO  [SecurityConfig] - signin successHandler()
+2025-07-31 14:33:47 INFO  [MemberController] - signinResult
+2025-07-31 14:33:47 INFO  [PlannerController] - home()
+2025-07-31 14:35:30 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 2652 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-31 14:35:30 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-31 14:35:35 INFO  [CalendarApplication] - Started CalendarApplication in 5.044 seconds (process running for 5.763)
+2025-07-31 14:35:40 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-07-31 14:35:40 INFO  [SecurityConfig] - signin successHandler()
+2025-07-31 14:35:40 INFO  [MemberController] - signinResult
+2025-07-31 14:35:41 INFO  [PlannerController] - home()
+2025-07-31 14:37:28 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 1932 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-31 14:37:28 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-31 14:37:33 INFO  [CalendarApplication] - Started CalendarApplication in 5.318 seconds (process running for 6.065)
+2025-07-31 14:37:36 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-07-31 14:37:37 INFO  [SecurityConfig] - signin successHandler()
+2025-07-31 14:37:37 INFO  [MemberController] - signinResult
+2025-07-31 14:37:38 INFO  [PlannerController] - home()
+2025-07-31 14:37:58 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 5764 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-31 14:37:58 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-31 14:38:03 INFO  [CalendarApplication] - Started CalendarApplication in 5.138 seconds (process running for 5.892)
+2025-07-31 14:38:07 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-07-31 14:38:07 INFO  [SecurityConfig] - signin successHandler()
+2025-07-31 14:38:07 INFO  [MemberController] - signinResult
+2025-07-31 14:38:08 INFO  [PlannerController] - home()
+2025-07-31 14:41:06 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 17656 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-31 14:41:06 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-31 14:41:10 INFO  [CalendarApplication] - Started CalendarApplication in 4.857 seconds (process running for 5.552)
+2025-07-31 14:41:18 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-07-31 14:41:18 INFO  [SecurityConfig] - signin successHandler()
+2025-07-31 14:41:18 INFO  [MemberController] - signinResult
+2025-07-31 14:41:19 INFO  [PlannerController] - home()
+2025-07-31 14:41:30 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 12272 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-31 14:41:30 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-31 14:41:35 INFO  [CalendarApplication] - Started CalendarApplication in 5.128 seconds (process running for 5.892)
+2025-07-31 14:41:39 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-07-31 14:41:39 INFO  [SecurityConfig] - signin successHandler()
+2025-07-31 14:41:39 INFO  [MemberController] - signinResult
+2025-07-31 14:41:39 INFO  [PlannerController] - home()
+2025-07-31 14:45:21 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 5996 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-31 14:45:21 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-31 14:45:25 INFO  [CalendarApplication] - Started CalendarApplication in 5.091 seconds (process running for 5.792)
+2025-07-31 14:45:32 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-07-31 14:45:32 INFO  [SecurityConfig] - signin successHandler()
+2025-07-31 14:45:32 INFO  [MemberController] - signinResult
+2025-07-31 14:45:33 INFO  [PlannerController] - home()
+2025-07-31 14:47:06 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 18192 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-31 14:47:07 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-31 14:47:11 INFO  [CalendarApplication] - Started CalendarApplication in 4.991 seconds (process running for 5.696)
+2025-07-31 14:47:19 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-07-31 14:47:20 INFO  [SecurityConfig] - signin successHandler()
+2025-07-31 14:47:20 INFO  [MemberController] - signinResult
+2025-07-31 14:47:21 INFO  [PlannerController] - home()
+2025-07-31 14:58:58 INFO  [PlannerController] - home()
+2025-07-31 14:59:03 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 11696 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-31 14:59:03 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-31 14:59:08 INFO  [CalendarApplication] - Started CalendarApplication in 5.218 seconds (process running for 5.969)
+2025-07-31 14:59:12 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-07-31 14:59:13 INFO  [SecurityConfig] - signin successHandler()
+2025-07-31 14:59:13 INFO  [MemberController] - signinResult
+2025-07-31 14:59:14 INFO  [PlannerController] - home()
+2025-07-31 15:07:03 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 1432 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-31 15:07:03 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-31 15:07:08 INFO  [CalendarApplication] - Started CalendarApplication in 5.119 seconds (process running for 5.814)
+2025-07-31 15:07:25 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-07-31 15:07:25 INFO  [SecurityConfig] - signin successHandler()
+2025-07-31 15:07:25 INFO  [MemberController] - signinResult
+2025-07-31 15:07:26 INFO  [PlannerController] - home()
+2025-07-31 15:09:16 INFO  [PlannerController] - home()
+2025-07-31 15:09:20 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 6536 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-31 15:09:20 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-31 15:09:25 INFO  [CalendarApplication] - Started CalendarApplication in 5.242 seconds (process running for 5.982)
+2025-07-31 15:09:29 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-07-31 15:09:29 INFO  [SecurityConfig] - signin successHandler()
+2025-07-31 15:09:29 INFO  [MemberController] - signinResult
+2025-07-31 15:09:30 INFO  [PlannerController] - home()
+2025-07-31 15:47:13 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 17084 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-31 15:47:13 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-31 15:47:18 INFO  [CalendarApplication] - Started CalendarApplication in 5.15 seconds (process running for 5.865)
+2025-07-31 15:47:21 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-07-31 15:47:21 INFO  [SecurityConfig] - signin successHandler()
+2025-07-31 15:47:21 INFO  [MemberController] - signinResult
+2025-07-31 15:47:22 INFO  [PlannerController] - home()
+2025-07-31 15:47:43 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 5760 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-31 15:47:43 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-31 15:47:47 INFO  [CalendarApplication] - Started CalendarApplication in 4.979 seconds (process running for 5.693)
+2025-07-31 15:48:05 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 10200 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-31 15:48:05 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-31 15:48:09 INFO  [CalendarApplication] - Started CalendarApplication in 5.204 seconds (process running for 5.943)
+2025-07-31 15:48:13 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-07-31 15:48:13 INFO  [SecurityConfig] - signin successHandler()
+2025-07-31 15:48:13 INFO  [MemberController] - signinResult
+2025-07-31 15:48:14 INFO  [PlannerController] - home()
+2025-07-31 16:02:34 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 5516 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-31 16:02:34 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-31 16:02:38 INFO  [CalendarApplication] - Started CalendarApplication in 4.959 seconds (process running for 5.672)
+2025-07-31 16:02:44 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-07-31 16:02:44 INFO  [SecurityConfig] - signin successHandler()
+2025-07-31 16:02:44 INFO  [MemberController] - signinResult
+2025-07-31 16:02:55 INFO  [PlannerController] - home()
+2025-07-31 16:03:32 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 15620 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-31 16:03:32 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-31 16:03:36 INFO  [CalendarApplication] - Started CalendarApplication in 5.143 seconds (process running for 5.957)
+2025-07-31 16:03:41 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-07-31 16:03:41 INFO  [SecurityConfig] - signin successHandler()
+2025-07-31 16:03:41 INFO  [MemberController] - signinResult
+2025-07-31 16:03:42 INFO  [PlannerController] - home()
+2025-07-31 16:15:45 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 18088 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-31 16:15:45 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-31 16:15:50 INFO  [CalendarApplication] - Started CalendarApplication in 5.434 seconds (process running for 6.172)
+2025-07-31 16:15:54 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-07-31 16:15:54 INFO  [SecurityConfig] - signin successHandler()
+2025-07-31 16:15:54 INFO  [MemberController] - signinResult
+2025-07-31 16:15:55 INFO  [PlannerController] - home()
+2025-07-31 16:16:36 INFO  [PlannerController] - home()
+2025-07-31 16:16:51 INFO  [PlannerController] - home()
+2025-07-31 16:20:19 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 19428 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-31 16:20:19 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-31 16:20:23 INFO  [CalendarApplication] - Started CalendarApplication in 4.894 seconds (process running for 5.624)
+2025-07-31 16:20:39 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-07-31 16:20:39 INFO  [SecurityConfig] - signin successHandler()
+2025-07-31 16:20:39 INFO  [MemberController] - signinResult
+2025-07-31 16:20:43 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-07-31 16:20:43 INFO  [SecurityConfig] - signin successHandler()
+2025-07-31 16:20:43 INFO  [MemberController] - signinResult
+2025-07-31 16:20:44 INFO  [PlannerController] - home()
+2025-07-31 16:21:28 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 808 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-07-31 16:21:28 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-07-31 16:21:33 INFO  [CalendarApplication] - Started CalendarApplication in 4.876 seconds (process running for 5.594)
+2025-08-01 10:47:32 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 12256 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-08-01 10:47:32 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-08-01 10:48:23 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 5992 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-08-01 10:48:23 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-08-01 10:49:14 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 12176 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-08-01 10:49:14 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-08-01 10:49:19 INFO  [CalendarApplication] - Started CalendarApplication in 5.284 seconds (process running for 5.976)
+2025-08-01 11:40:47 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 22300 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-08-01 11:40:47 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-08-01 11:40:52 INFO  [CalendarApplication] - Started CalendarApplication in 5.055 seconds (process running for 5.745)
+2025-08-01 11:40:59 INFO  [HomeController] - INFO: home()
+2025-08-01 11:41:07 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-08-01 11:41:07 INFO  [SecurityConfig] - signin successHandler()
+2025-08-01 11:41:07 INFO  [MemberController] - signinResult
+2025-08-01 11:41:07 INFO  [PlannerController] - home()
+2025-08-01 11:45:21 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 17508 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-08-01 11:45:21 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-08-01 11:45:26 INFO  [CalendarApplication] - Started CalendarApplication in 5.458 seconds (process running for 6.182)
+2025-08-01 11:45:34 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-08-01 11:45:35 INFO  [SecurityConfig] - signin successHandler()
+2025-08-01 11:45:35 INFO  [MemberController] - signinResult
+2025-08-01 11:45:36 INFO  [PlannerController] - home()
+2025-08-01 11:48:07 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 14704 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-08-01 11:48:07 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-08-01 11:48:14 INFO  [CalendarApplication] - Started CalendarApplication in 7.59 seconds (process running for 8.631)
+2025-08-01 11:48:42 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-08-01 11:48:42 INFO  [SecurityConfig] - signin successHandler()
+2025-08-01 11:48:42 INFO  [MemberController] - signinResult
+2025-08-01 11:48:43 INFO  [PlannerController] - home()
+2025-08-01 11:54:21 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 18028 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-08-01 11:54:21 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-08-01 11:54:26 INFO  [CalendarApplication] - Started CalendarApplication in 5.079 seconds (process running for 5.77)
+2025-08-01 11:54:32 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-08-01 11:54:32 INFO  [SecurityConfig] - signin successHandler()
+2025-08-01 11:54:32 INFO  [MemberController] - signinResult
+2025-08-01 11:54:33 INFO  [PlannerController] - home()
+2025-08-01 11:55:14 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 19724 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-08-01 11:55:14 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-08-01 11:55:19 INFO  [CalendarApplication] - Started CalendarApplication in 5.141 seconds (process running for 5.874)
+2025-08-01 11:55:31 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-08-01 11:55:31 INFO  [SecurityConfig] - signin successHandler()
+2025-08-01 11:55:31 INFO  [MemberController] - signinResult
+2025-08-01 11:55:31 INFO  [PlannerController] - home()
+2025-08-01 11:58:22 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 19536 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-08-01 11:58:22 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-08-01 11:58:26 INFO  [CalendarApplication] - Started CalendarApplication in 5.111 seconds (process running for 5.803)
+2025-08-01 11:58:54 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-08-01 11:58:54 INFO  [SecurityConfig] - signin successHandler()
+2025-08-01 11:58:54 INFO  [MemberController] - signinResult
+2025-08-01 11:58:55 INFO  [PlannerController] - home()
+2025-08-01 12:06:11 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 16348 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-08-01 12:06:11 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-08-01 12:06:16 INFO  [CalendarApplication] - Started CalendarApplication in 5.023 seconds (process running for 5.732)
+2025-08-01 12:06:23 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-08-01 12:06:23 INFO  [SecurityConfig] - signin successHandler()
+2025-08-01 12:06:23 INFO  [MemberController] - signinResult
+2025-08-01 12:06:24 INFO  [PlannerController] - home()
+2025-08-01 12:06:34 INFO  [PlannerController] - writePlan()
+2025-08-01 12:06:34 INFO  [UploadFileService] - FILE UPLOAD FAIL!!
+2025-08-01 12:07:35 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 3400 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-08-01 12:07:35 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-08-01 12:07:39 INFO  [CalendarApplication] - Started CalendarApplication in 5.089 seconds (process running for 5.804)
+2025-08-01 12:09:19 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 22288 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-08-01 12:09:19 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-08-01 12:09:24 INFO  [CalendarApplication] - Started CalendarApplication in 5.014 seconds (process running for 5.707)
+2025-08-01 12:09:38 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-08-01 12:09:38 INFO  [SecurityConfig] - signin successHandler()
+2025-08-01 12:09:38 INFO  [MemberController] - signinResult
+2025-08-01 12:09:39 INFO  [PlannerController] - home()
+2025-08-01 12:09:44 INFO  [PlannerController] - writePlan()
+2025-08-01 12:09:44 INFO  [UploadFileService] - FILE UPLOAD FAIL!!
+2025-08-01 12:20:25 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 11332 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-08-01 12:20:25 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-08-01 12:20:30 INFO  [CalendarApplication] - Started CalendarApplication in 5.447 seconds (process running for 6.224)
+2025-08-01 12:20:35 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-08-01 12:20:35 INFO  [SecurityConfig] - signin successHandler()
+2025-08-01 12:20:35 INFO  [MemberController] - signinResult
+2025-08-01 12:20:36 INFO  [PlannerController] - home()
+2025-08-01 12:20:45 INFO  [PlannerController] - writePlan()
+2025-08-01 12:20:45 INFO  [UploadFileService] - FILE UPLOAD SUCCESS!!
+2025-08-01 12:20:45 INFO  [PlannerService] - writePlan()
+2025-08-01 12:20:45 INFO  [PlannerService] - INSERT NEW PLAN SUCCESS!!
+2025-08-01 13:35:48 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 16748 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-08-01 13:35:48 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-08-01 13:35:52 INFO  [CalendarApplication] - Started CalendarApplication in 4.874 seconds (process running for 5.59)
+2025-08-01 13:36:07 INFO  [HomeController] - INFO: home()
+2025-08-01 13:36:11 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-08-01 13:36:11 INFO  [SecurityConfig] - signin successHandler()
+2025-08-01 13:36:11 INFO  [MemberController] - signinResult
+2025-08-01 13:36:15 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-08-01 13:36:15 INFO  [SecurityConfig] - signin successHandler()
+2025-08-01 13:36:15 INFO  [MemberController] - signinResult
+2025-08-01 13:36:16 INFO  [PlannerController] - home()
+2025-08-01 13:36:56 INFO  [PlannerController] - writePlan()
+2025-08-01 13:36:56 INFO  [UploadFileService] - FILE UPLOAD SUCCESS!!
+2025-08-01 13:36:56 INFO  [PlannerService] - writePlan()
+2025-08-01 13:36:56 INFO  [PlannerService] - INSERT NEW PLAN SUCCESS!!
+2025-08-01 13:37:50 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 15636 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-08-01 13:37:50 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-08-01 13:37:54 INFO  [CalendarApplication] - Started CalendarApplication in 5.04 seconds (process running for 5.731)
+2025-08-01 13:37:58 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-08-01 13:37:58 INFO  [SecurityConfig] - signin successHandler()
+2025-08-01 13:37:58 INFO  [MemberController] - signinResult
+2025-08-01 13:38:00 INFO  [PlannerController] - home()
+2025-08-01 13:38:20 INFO  [PlannerController] - writePlan()
+2025-08-01 13:38:20 INFO  [UploadFileService] - FILE UPLOAD SUCCESS!!
+2025-08-01 13:38:20 INFO  [PlannerService] - writePlan()
+2025-08-01 13:38:20 INFO  [PlannerService] - INSERT NEW PLAN SUCCESS!!
+2025-08-01 13:40:43 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 19356 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-08-01 13:40:43 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-08-01 13:40:47 INFO  [CalendarApplication] - Started CalendarApplication in 4.906 seconds (process running for 5.591)
+2025-08-01 13:41:10 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-08-01 13:41:10 INFO  [SecurityConfig] - signin successHandler()
+2025-08-01 13:41:10 INFO  [MemberController] - signinResult
+2025-08-01 13:41:11 INFO  [PlannerController] - home()
+2025-08-01 13:41:30 INFO  [PlannerController] - writePlan()
+2025-08-01 13:41:30 INFO  [UploadFileService] - FILE UPLOAD SUCCESS!!
+2025-08-01 13:41:30 INFO  [PlannerService] - writePlan()
+2025-08-01 13:41:30 INFO  [PlannerService] - INSERT NEW PLAN SUCCESS!!
+2025-08-01 13:58:41 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 1404 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-08-01 13:58:41 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-08-01 13:58:46 INFO  [CalendarApplication] - Started CalendarApplication in 4.926 seconds (process running for 5.624)
+2025-08-01 13:59:02 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-08-01 13:59:02 INFO  [SecurityConfig] - signin successHandler()
+2025-08-01 13:59:02 INFO  [MemberController] - signinResult
+2025-08-01 13:59:03 INFO  [PlannerController] - home()
+2025-08-01 13:59:32 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 11368 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-08-01 13:59:32 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-08-01 13:59:37 INFO  [CalendarApplication] - Started CalendarApplication in 4.996 seconds (process running for 5.709)
+2025-08-01 13:59:46 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-08-01 13:59:46 INFO  [SecurityConfig] - signin successHandler()
+2025-08-01 13:59:46 INFO  [MemberController] - signinResult
+2025-08-01 13:59:47 INFO  [PlannerController] - home()
+2025-08-01 14:00:13 INFO  [PlannerController] - writePlan()
+2025-08-01 14:00:13 INFO  [UploadFileService] - FILE UPLOAD SUCCESS!!
+2025-08-01 14:00:13 INFO  [PlannerService] - writePlan()
+2025-08-01 14:00:13 INFO  [PlannerService] - INSERT NEW PLAN SUCCESS!!
+2025-08-01 14:02:13 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 7148 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-08-01 14:02:13 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-08-01 14:02:19 INFO  [CalendarApplication] - Started CalendarApplication in 6.086 seconds (process running for 7.111)
+2025-08-01 14:04:54 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 17364 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-08-01 14:04:54 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-08-01 14:04:59 INFO  [CalendarApplication] - Started CalendarApplication in 5.208 seconds (process running for 5.925)
+2025-08-01 14:05:01 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-08-01 14:05:02 INFO  [SecurityConfig] - signin successHandler()
+2025-08-01 14:05:02 INFO  [MemberController] - signinResult
+2025-08-01 14:05:03 INFO  [PlannerController] - home()
+2025-08-01 14:07:43 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 20544 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-08-01 14:07:43 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-08-01 14:07:47 INFO  [CalendarApplication] - Started CalendarApplication in 4.928 seconds (process running for 5.653)
+2025-08-01 14:07:59 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-08-01 14:07:59 INFO  [SecurityConfig] - signin successHandler()
+2025-08-01 14:07:59 INFO  [MemberController] - signinResult
+2025-08-01 14:08:00 INFO  [PlannerController] - home()
+2025-08-01 14:09:11 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 9428 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-08-01 14:09:11 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-08-01 14:09:16 INFO  [CalendarApplication] - Started CalendarApplication in 5.159 seconds (process running for 5.86)
+2025-08-01 14:09:19 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-08-01 14:09:19 INFO  [SecurityConfig] - signin successHandler()
+2025-08-01 14:09:19 INFO  [MemberController] - signinResult
+2025-08-01 14:09:24 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 20700 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-08-01 14:09:24 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-08-01 14:09:29 INFO  [CalendarApplication] - Started CalendarApplication in 5.2 seconds (process running for 5.911)
+2025-08-01 14:09:36 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-08-01 14:09:37 INFO  [SecurityConfig] - signin successHandler()
+2025-08-01 14:09:37 INFO  [MemberController] - signinResult
+2025-08-01 14:09:38 INFO  [PlannerController] - home()
+2025-08-01 14:15:27 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 19860 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-08-01 14:15:27 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-08-01 14:15:32 INFO  [CalendarApplication] - Started CalendarApplication in 5.809 seconds (process running for 6.702)
+2025-08-01 14:15:46 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-08-01 14:15:46 INFO  [SecurityConfig] - signin successHandler()
+2025-08-01 14:15:46 INFO  [MemberController] - signinResult
+2025-08-01 14:15:47 INFO  [PlannerController] - home()
+2025-08-01 14:15:50 INFO  [PlannerController] - home()
+2025-08-01 14:45:40 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 10152 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-08-01 14:45:40 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-08-01 14:45:44 INFO  [CalendarApplication] - Started CalendarApplication in 4.972 seconds (process running for 5.735)
+2025-08-01 14:46:36 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-08-01 14:46:37 INFO  [SecurityConfig] - signin successHandler()
+2025-08-01 14:46:37 INFO  [MemberController] - signinResult
+2025-08-01 14:46:37 INFO  [PlannerController] - home()
+2025-08-01 14:46:37 INFO  [PlannerController] - getPlans()
+2025-08-01 14:46:37 INFO  [PlannerService] - getPlans()
+2025-08-01 14:48:40 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 17184 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-08-01 14:48:40 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-08-01 14:48:45 INFO  [CalendarApplication] - Started CalendarApplication in 5.792 seconds (process running for 6.68)
+2025-08-01 14:50:38 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-08-01 14:50:38 INFO  [SecurityConfig] - signin successHandler()
+2025-08-01 14:50:38 INFO  [MemberController] - signinResult
+2025-08-01 14:50:39 INFO  [PlannerController] - home()
+2025-08-01 14:50:39 INFO  [PlannerController] - getPlans()
+2025-08-01 14:50:39 INFO  [PlannerService] - getPlans()
+2025-08-01 14:52:09 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 10248 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-08-01 14:52:09 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-08-01 14:52:14 INFO  [CalendarApplication] - Started CalendarApplication in 5.318 seconds (process running for 6.06)
+2025-08-01 14:52:41 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-08-01 14:52:41 INFO  [SecurityConfig] - signin successHandler()
+2025-08-01 14:52:41 INFO  [MemberController] - signinResult
+2025-08-01 14:52:42 INFO  [PlannerController] - home()
+2025-08-01 14:52:42 INFO  [PlannerController] - getPlans()
+2025-08-01 14:52:42 INFO  [PlannerService] - getPlans()
+2025-08-01 14:52:52 INFO  [PlannerController] - getPlans()
+2025-08-01 14:52:52 INFO  [PlannerService] - getPlans()
+2025-08-01 14:52:53 INFO  [PlannerController] - getPlans()
+2025-08-01 14:52:53 INFO  [PlannerService] - getPlans()
+2025-08-01 14:53:09 INFO  [PlannerController] - writePlan()
+2025-08-01 14:53:09 INFO  [UploadFileService] - FILE UPLOAD SUCCESS!!
+2025-08-01 14:53:09 INFO  [PlannerService] - writePlan()
+2025-08-01 14:53:09 INFO  [PlannerService] - INSERT NEW PLAN SUCCESS!!
+2025-08-01 14:53:10 INFO  [PlannerController] - getPlans()
+2025-08-01 14:53:10 INFO  [PlannerService] - getPlans()
+2025-08-01 14:53:14 INFO  [PlannerController] - getPlans()
+2025-08-01 14:53:14 INFO  [PlannerService] - getPlans()
+2025-08-01 14:53:15 INFO  [PlannerController] - getPlans()
+2025-08-01 14:53:15 INFO  [PlannerService] - getPlans()
+2025-08-04 10:03:59 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 17632 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-08-04 10:03:59 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-08-04 10:04:05 INFO  [CalendarApplication] - Started CalendarApplication in 6.106 seconds (process running for 6.939)
+2025-08-04 10:04:24 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 21692 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-08-04 10:04:24 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-08-04 10:04:29 INFO  [CalendarApplication] - Started CalendarApplication in 5.085 seconds (process running for 5.8)
+2025-08-04 10:04:41 INFO  [HomeController] - INFO: home()
+2025-08-04 10:05:03 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-08-04 10:05:03 INFO  [SecurityConfig] - signin successHandler()
+2025-08-04 10:05:03 INFO  [MemberController] - signinResult
+2025-08-04 10:05:04 INFO  [PlannerController] - home()
+2025-08-04 10:05:04 INFO  [PlannerController] - getPlans()
+2025-08-04 10:05:04 INFO  [PlannerService] - getPlans()
+2025-08-04 10:09:41 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 1508 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-08-04 10:09:41 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-08-04 10:09:46 INFO  [CalendarApplication] - Started CalendarApplication in 5.269 seconds (process running for 5.987)
+2025-08-04 10:10:25 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 22308 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-08-04 10:10:25 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-08-04 10:10:30 INFO  [CalendarApplication] - Started CalendarApplication in 5.273 seconds (process running for 6.041)
+2025-08-04 10:46:00 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 22744 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-08-04 10:46:00 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-08-04 10:46:04 INFO  [CalendarApplication] - Started CalendarApplication in 4.998 seconds (process running for 5.69)
+2025-08-04 10:46:10 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-08-04 10:46:10 INFO  [SecurityConfig] - signin successHandler()
+2025-08-04 10:46:10 INFO  [MemberController] - signinResult
+2025-08-04 10:46:11 INFO  [PlannerController] - home()
+2025-08-04 10:47:00 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 10428 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-08-04 10:47:00 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-08-04 10:47:04 INFO  [CalendarApplication] - Started CalendarApplication in 4.991 seconds (process running for 5.722)
+2025-08-04 10:47:15 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-08-04 10:47:16 INFO  [SecurityConfig] - signin successHandler()
+2025-08-04 10:47:16 INFO  [MemberController] - signinResult
+2025-08-04 10:47:16 INFO  [PlannerController] - home()
+2025-08-04 10:47:16 INFO  [PlannerController] - getPlans()
+2025-08-04 10:47:16 INFO  [PlannerService] - getPlans()
+2025-08-04 10:47:19 INFO  [PlannerController] - getPlan()
+2025-08-04 10:47:22 INFO  [PlannerController] - getPlan()
+2025-08-04 10:52:24 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 20016 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-08-04 10:52:24 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-08-04 10:52:29 INFO  [CalendarApplication] - Started CalendarApplication in 5.128 seconds (process running for 5.836)
+2025-08-04 10:52:40 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-08-04 10:52:41 INFO  [SecurityConfig] - signin successHandler()
+2025-08-04 10:52:41 INFO  [MemberController] - signinResult
+2025-08-04 10:52:42 INFO  [PlannerController] - home()
+2025-08-04 10:52:42 INFO  [PlannerController] - getPlans()
+2025-08-04 10:52:42 INFO  [PlannerService] - getPlans()
+2025-08-04 10:52:45 INFO  [PlannerController] - getPlan()
+2025-08-04 10:54:05 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 19328 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-08-04 10:54:05 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-08-04 10:54:09 INFO  [CalendarApplication] - Started CalendarApplication in 5.086 seconds (process running for 5.813)
+2025-08-04 10:54:17 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-08-04 10:54:17 INFO  [SecurityConfig] - signin successHandler()
+2025-08-04 10:54:17 INFO  [MemberController] - signinResult
+2025-08-04 10:54:18 INFO  [PlannerController] - home()
+2025-08-04 10:54:18 INFO  [PlannerController] - getPlans()
+2025-08-04 10:54:18 INFO  [PlannerService] - getPlans()
+2025-08-04 10:54:19 INFO  [PlannerController] - getPlan()
+2025-08-04 10:55:28 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 13136 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-08-04 10:55:28 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-08-04 10:55:33 INFO  [CalendarApplication] - Started CalendarApplication in 4.955 seconds (process running for 5.645)
+2025-08-04 10:55:37 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-08-04 10:55:37 INFO  [SecurityConfig] - signin successHandler()
+2025-08-04 10:55:37 INFO  [MemberController] - signinResult
+2025-08-04 10:55:39 INFO  [PlannerController] - home()
+2025-08-04 10:55:39 INFO  [PlannerController] - getPlans()
+2025-08-04 10:55:39 INFO  [PlannerService] - getPlans()
+2025-08-04 10:55:40 INFO  [PlannerController] - getPlan()
+2025-08-04 10:56:18 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 7180 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-08-04 10:56:18 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-08-04 10:56:23 INFO  [CalendarApplication] - Started CalendarApplication in 5.115 seconds (process running for 5.834)
+2025-08-04 10:56:42 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-08-04 10:56:42 INFO  [SecurityConfig] - signin successHandler()
+2025-08-04 10:56:42 INFO  [MemberController] - signinResult
+2025-08-04 10:56:43 INFO  [PlannerController] - home()
+2025-08-04 10:56:43 INFO  [PlannerController] - getPlans()
+2025-08-04 10:56:43 INFO  [PlannerService] - getPlans()
+2025-08-04 10:56:44 INFO  [PlannerController] - getPlan()
+2025-08-04 10:59:27 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 22088 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-08-04 10:59:27 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-08-04 10:59:31 INFO  [CalendarApplication] - Started CalendarApplication in 5.338 seconds (process running for 6.047)
+2025-08-04 10:59:38 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-08-04 10:59:38 INFO  [SecurityConfig] - signin successHandler()
+2025-08-04 10:59:38 INFO  [MemberController] - signinResult
+2025-08-04 10:59:39 INFO  [PlannerController] - home()
+2025-08-04 10:59:39 INFO  [PlannerController] - getPlans()
+2025-08-04 10:59:39 INFO  [PlannerService] - getPlans()
+2025-08-04 10:59:40 INFO  [PlannerController] - getPlan()
+2025-08-04 10:59:41 INFO  [PlannerController] - getPlan()
+2025-08-04 10:59:42 INFO  [PlannerController] - getPlan()
+2025-08-04 10:59:42 INFO  [PlannerController] - getPlan()
+2025-08-04 10:59:42 INFO  [PlannerController] - getPlan()
+2025-08-04 10:59:42 INFO  [PlannerController] - getPlan()
+2025-08-04 10:59:50 INFO  [PlannerController] - getPlan()
+2025-08-04 11:00:19 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 19260 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-08-04 11:00:19 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-08-04 11:00:23 INFO  [CalendarApplication] - Started CalendarApplication in 5.003 seconds (process running for 5.727)
+2025-08-04 11:00:45 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 23500 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-08-04 11:00:45 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-08-04 11:00:49 INFO  [CalendarApplication] - Started CalendarApplication in 5.251 seconds (process running for 5.938)
+2025-08-04 11:00:52 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-08-04 11:00:52 INFO  [SecurityConfig] - signin successHandler()
+2025-08-04 11:00:53 INFO  [MemberController] - signinResult
+2025-08-04 11:00:53 INFO  [PlannerController] - home()
+2025-08-04 11:00:53 INFO  [PlannerController] - getPlans()
+2025-08-04 11:00:53 INFO  [PlannerService] - getPlans()
+2025-08-04 11:00:54 INFO  [PlannerController] - getPlan()
+2025-08-04 11:01:12 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 5096 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-08-04 11:01:12 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-08-04 11:01:16 INFO  [CalendarApplication] - Started CalendarApplication in 4.922 seconds (process running for 5.698)
+2025-08-04 11:01:32 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-08-04 11:01:32 INFO  [SecurityConfig] - signin successHandler()
+2025-08-04 11:01:32 INFO  [MemberController] - signinResult
+2025-08-04 11:01:32 INFO  [PlannerController] - home()
+2025-08-04 11:01:32 INFO  [PlannerController] - getPlans()
+2025-08-04 11:01:32 INFO  [PlannerService] - getPlans()
+2025-08-04 11:01:33 INFO  [PlannerController] - getPlan()
+2025-08-04 11:01:35 INFO  [PlannerController] - getPlan()
+2025-08-04 11:01:42 INFO  [PlannerController] - getPlan()
+2025-08-04 11:01:55 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 22764 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-08-04 11:01:55 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-08-04 11:01:59 INFO  [CalendarApplication] - Started CalendarApplication in 5.217 seconds (process running for 5.985)
+2025-08-04 11:02:16 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-08-04 11:02:17 INFO  [SecurityConfig] - signin successHandler()
+2025-08-04 11:02:17 INFO  [MemberController] - signinResult
+2025-08-04 11:02:17 INFO  [PlannerController] - home()
+2025-08-04 11:02:17 INFO  [PlannerController] - getPlans()
+2025-08-04 11:02:17 INFO  [PlannerService] - getPlans()
+2025-08-04 11:02:18 INFO  [PlannerController] - getPlan()
+2025-08-04 11:04:07 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 17812 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-08-04 11:04:07 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-08-04 11:04:12 INFO  [CalendarApplication] - Started CalendarApplication in 5.327 seconds (process running for 6.017)
+2025-08-04 11:04:15 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-08-04 11:04:16 INFO  [SecurityConfig] - signin successHandler()
+2025-08-04 11:04:16 INFO  [MemberController] - signinResult
+2025-08-04 11:04:16 INFO  [PlannerController] - home()
+2025-08-04 11:04:16 INFO  [PlannerController] - getPlans()
+2025-08-04 11:04:16 INFO  [PlannerService] - getPlans()
+2025-08-04 11:04:18 INFO  [PlannerController] - getPlan()
+2025-08-04 11:04:36 INFO  [PlannerController] - getPlan()
+2025-08-04 11:04:45 INFO  [PlannerController] - getPlan()
+2025-08-04 11:06:19 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 7320 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-08-04 11:06:19 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-08-04 11:06:24 INFO  [CalendarApplication] - Started CalendarApplication in 5.256 seconds (process running for 5.973)
+2025-08-04 11:06:29 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-08-04 11:06:29 INFO  [SecurityConfig] - signin successHandler()
+2025-08-04 11:06:29 INFO  [MemberController] - signinResult
+2025-08-04 11:06:29 INFO  [PlannerController] - home()
+2025-08-04 11:06:29 INFO  [PlannerController] - getPlans()
+2025-08-04 11:06:29 INFO  [PlannerService] - getPlans()
+2025-08-04 11:06:30 INFO  [PlannerController] - getPlan()
+2025-08-04 11:07:50 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 20024 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-08-04 11:07:50 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-08-04 11:07:54 INFO  [CalendarApplication] - Started CalendarApplication in 5.122 seconds (process running for 5.84)
+2025-08-04 11:07:58 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-08-04 11:07:58 INFO  [SecurityConfig] - signin successHandler()
+2025-08-04 11:07:58 INFO  [MemberController] - signinResult
+2025-08-04 11:07:58 INFO  [PlannerController] - home()
+2025-08-04 11:07:59 INFO  [PlannerController] - getPlans()
+2025-08-04 11:07:59 INFO  [PlannerService] - getPlans()
+2025-08-04 11:08:00 INFO  [PlannerController] - getPlan()
+2025-08-04 11:19:32 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 11164 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-08-04 11:19:32 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-08-04 11:19:37 INFO  [CalendarApplication] - Started CalendarApplication in 4.91 seconds (process running for 5.635)
+2025-08-04 11:19:48 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-08-04 11:19:48 INFO  [SecurityConfig] - signin successHandler()
+2025-08-04 11:19:48 INFO  [MemberController] - signinResult
+2025-08-04 11:19:49 INFO  [PlannerController] - home()
+2025-08-04 11:19:49 INFO  [PlannerController] - getPlans()
+2025-08-04 11:19:49 INFO  [PlannerService] - getPlans()
+2025-08-04 11:19:50 INFO  [PlannerController] - getPlan()
+2025-08-04 11:19:50 INFO  [PlannerService] - getPlan()
+2025-08-04 11:19:52 INFO  [PlannerController] - removePlan()
+2025-08-04 11:19:52 INFO  [PlannerService] - removePlan()
+2025-08-04 11:20:28 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 15988 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-08-04 11:20:28 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-08-04 11:20:33 INFO  [CalendarApplication] - Started CalendarApplication in 5.266 seconds (process running for 6.019)
+2025-08-04 11:20:36 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-08-04 11:20:36 INFO  [SecurityConfig] - signin successHandler()
+2025-08-04 11:20:36 INFO  [MemberController] - signinResult
+2025-08-04 11:20:37 INFO  [PlannerController] - home()
+2025-08-04 11:20:37 INFO  [PlannerController] - getPlans()
+2025-08-04 11:20:37 INFO  [PlannerService] - getPlans()
+2025-08-04 11:20:38 INFO  [PlannerController] - getPlan()
+2025-08-04 11:20:38 INFO  [PlannerService] - getPlan()
+2025-08-04 11:20:39 INFO  [PlannerController] - removePlan()
+2025-08-04 11:20:39 INFO  [PlannerService] - removePlan()
+2025-08-04 11:20:51 INFO  [PlannerController] - removePlan()
+2025-08-04 11:20:51 INFO  [PlannerService] - removePlan()
+2025-08-04 11:20:56 INFO  [PlannerController] - removePlan()
+2025-08-04 11:20:56 INFO  [PlannerService] - removePlan()
+2025-08-04 11:21:15 INFO  [PlannerController] - removePlan()
+2025-08-04 11:21:15 INFO  [PlannerService] - removePlan()
+2025-08-04 11:21:47 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 21996 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-08-04 11:21:47 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-08-04 11:22:14 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 18748 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-08-04 11:22:14 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-08-04 11:22:18 INFO  [CalendarApplication] - Started CalendarApplication in 5.187 seconds (process running for 5.905)
+2025-08-04 11:22:22 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-08-04 11:22:22 INFO  [SecurityConfig] - signin successHandler()
+2025-08-04 11:22:22 INFO  [MemberController] - signinResult
+2025-08-04 11:22:23 INFO  [PlannerController] - home()
+2025-08-04 11:22:23 INFO  [PlannerController] - getPlans()
+2025-08-04 11:22:23 INFO  [PlannerService] - getPlans()
+2025-08-04 11:22:25 INFO  [PlannerController] - getPlan()
+2025-08-04 11:22:25 INFO  [PlannerService] - getPlan()
+2025-08-04 11:22:26 INFO  [PlannerController] - removePlan()
+2025-08-04 11:22:26 INFO  [PlannerService] - removePlan()
+2025-08-04 11:22:30 INFO  [PlannerController] - home()
+2025-08-04 11:22:30 INFO  [PlannerController] - getPlans()
+2025-08-04 11:22:30 INFO  [PlannerService] - getPlans()
+2025-08-04 11:36:33 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 10980 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-08-04 11:36:33 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-08-04 11:36:38 INFO  [CalendarApplication] - Started CalendarApplication in 5.407 seconds (process running for 6.159)
+2025-08-04 11:37:46 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-08-04 11:37:46 INFO  [SecurityConfig] - signin successHandler()
+2025-08-04 11:37:46 INFO  [MemberController] - signinResult
+2025-08-04 11:37:47 INFO  [PlannerController] - home()
+2025-08-04 11:37:47 INFO  [PlannerController] - getPlans()
+2025-08-04 11:37:47 INFO  [PlannerService] - getPlans()
+2025-08-04 11:37:48 INFO  [PlannerController] - getPlan()
+2025-08-04 11:37:48 INFO  [PlannerService] - getPlan()
+2025-08-04 11:37:50 INFO  [PlannerController] - removePlan()
+2025-08-04 11:37:50 INFO  [PlannerService] - removePlan()
+2025-08-04 11:37:51 INFO  [PlannerController] - getPlans()
+2025-08-04 11:37:51 INFO  [PlannerService] - getPlans()
+2025-08-04 11:37:53 INFO  [PlannerController] - home()
+2025-08-04 11:37:53 INFO  [PlannerController] - getPlans()
+2025-08-04 11:37:53 INFO  [PlannerService] - getPlans()
+2025-08-04 12:10:00 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 20124 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-08-04 12:10:00 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-08-04 12:10:05 INFO  [CalendarApplication] - Started CalendarApplication in 5.339 seconds (process running for 6.053)
+2025-08-04 12:10:25 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-08-04 12:10:25 INFO  [SecurityConfig] - signin successHandler()
+2025-08-04 12:10:25 INFO  [MemberController] - signinResult
+2025-08-04 12:10:26 INFO  [PlannerController] - home()
+2025-08-04 12:10:26 INFO  [PlannerController] - getPlans()
+2025-08-04 12:10:26 INFO  [PlannerService] - getPlans()
+2025-08-04 12:10:28 INFO  [PlannerController] - getPlan()
+2025-08-04 12:10:28 INFO  [PlannerService] - getPlan()
+2025-08-04 12:10:38 INFO  [PlannerController] - modifyPlan()
+2025-08-04 12:10:38 INFO  [PlannerService] - modifyPlan()
+2025-08-04 12:10:41 INFO  [PlannerController] - home()
+2025-08-04 12:10:42 INFO  [PlannerController] - getPlans()
+2025-08-04 12:10:42 INFO  [PlannerService] - getPlans()
+2025-08-04 12:10:42 INFO  [PlannerController] - getPlan()
+2025-08-04 12:10:42 INFO  [PlannerService] - getPlan()
+2025-08-04 12:10:45 INFO  [PlannerController] - modifyPlan()
+2025-08-04 12:10:45 INFO  [UploadFileService] - FILE UPLOAD SUCCESS!!
+2025-08-04 12:10:45 INFO  [PlannerService] - modifyPlan()
+2025-08-04 12:10:47 INFO  [PlannerController] - home()
+2025-08-04 12:10:47 INFO  [PlannerController] - getPlans()
+2025-08-04 12:10:47 INFO  [PlannerService] - getPlans()
+2025-08-04 12:10:48 INFO  [PlannerController] - getPlan()
+2025-08-04 12:10:48 INFO  [PlannerService] - getPlan()
+2025-08-04 12:12:17 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 2088 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-08-04 12:12:17 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-08-04 12:12:27 INFO  [CalendarApplication] - Starting CalendarApplication using Java 21.0.7 with PID 9140 (C:\dgg\spring_boot\pjt_intellij\calendar\calendar\build\classes\java\main started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-08-04 12:12:27 INFO  [CalendarApplication] - No active profile set, falling back to 1 default profile: "default"
+2025-08-04 12:12:31 INFO  [CalendarApplication] - Started CalendarApplication in 5.243 seconds (process running for 5.953)
+2025-08-04 12:12:35 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-08-04 12:12:35 INFO  [SecurityConfig] - signin successHandler()
+2025-08-04 12:12:35 INFO  [MemberController] - signinResult
+2025-08-04 12:12:36 INFO  [PlannerController] - home()
+2025-08-04 12:12:36 INFO  [PlannerController] - getPlans()
+2025-08-04 12:12:36 INFO  [PlannerService] - getPlans()
+2025-08-04 12:12:38 INFO  [PlannerController] - getPlan()
+2025-08-04 12:12:38 INFO  [PlannerService] - getPlan()
+2025-08-04 12:12:40 INFO  [PlannerController] - getPlan()
+2025-08-04 12:12:40 INFO  [PlannerService] - getPlan()
+2025-08-04 12:12:48 INFO  [PlannerController] - modifyPlan()
+2025-08-04 12:12:48 INFO  [UploadFileService] - FILE UPLOAD SUCCESS!!
+2025-08-04 12:12:48 INFO  [PlannerService] - modifyPlan()
+2025-08-04 12:12:50 INFO  [PlannerController] - getPlans()
+2025-08-04 12:12:50 INFO  [PlannerService] - getPlans()
+2025-08-04 12:13:18 INFO  [PlannerController] - writePlan()
+2025-08-04 12:13:18 INFO  [UploadFileService] - FILE UPLOAD SUCCESS!!
+2025-08-04 12:13:18 INFO  [PlannerService] - writePlan()
+2025-08-04 12:13:18 INFO  [PlannerService] - INSERT NEW PLAN SUCCESS!!
+2025-08-04 12:13:19 INFO  [PlannerController] - getPlans()
+2025-08-04 12:13:19 INFO  [PlannerService] - getPlans()
+2025-08-04 12:13:21 INFO  [PlannerController] - getPlan()
+2025-08-04 12:13:21 INFO  [PlannerService] - getPlan()
+2025-08-04 14:36:07 INFO  [MemberDetailsService] - loadUserByUsername()
+2025-08-04 14:36:07 INFO  [SecurityConfig] - signin successHandler()
+2025-08-04 14:36:07 INFO  [MemberController] - signinResult
+2025-08-04 14:36:08 INFO  [PlannerController] - home()
+2025-08-04 14:36:08 INFO  [PlannerController] - getPlans()
+2025-08-04 14:36:08 INFO  [PlannerService] - getPlans()
+2025-08-04 14:36:09 INFO  [PlannerController] - getPlan()
+2025-08-04 14:36:09 INFO  [PlannerService] - getPlan()
+2025-08-04 14:38:38 INFO  [PlannerController] - getPlan()
+2025-08-04 14:38:38 INFO  [PlannerService] - getPlan()
+2025-08-05 09:46:59 INFO  [CalendarApplicationTests] - Starting CalendarApplicationTests using Java 21.0.7 with PID 11860 (started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-08-05 09:46:59 INFO  [CalendarApplicationTests] - No active profile set, falling back to 1 default profile: "default"
+2025-08-05 09:47:05 INFO  [CalendarApplicationTests] - Started CalendarApplicationTests in 6.466 seconds (process running for 8.111)
+2025-08-05 09:54:07 INFO  [CalendarApplicationTests] - Starting CalendarApplicationTests using Java 21.0.7 with PID 21744 (started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-08-05 09:54:07 INFO  [CalendarApplicationTests] - No active profile set, falling back to 1 default profile: "default"
+2025-08-05 09:54:24 INFO  [CalendarApplicationTests] - Started CalendarApplicationTests in 17.365 seconds (process running for 19.034)
+2025-08-05 09:56:21 INFO  [CalendarApplicationTests] - Starting CalendarApplicationTests using Java 21.0.7 with PID 10116 (started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-08-05 09:56:21 INFO  [CalendarApplicationTests] - No active profile set, falling back to 1 default profile: "default"
+2025-08-05 09:56:37 INFO  [CalendarApplicationTests] - Started CalendarApplicationTests in 15.742 seconds (process running for 17.349)
+2025-08-05 10:09:01 INFO  [CalendarApplicationTests] - Starting CalendarApplicationTests using Java 21.0.7 with PID 19532 (started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-08-05 10:09:01 INFO  [CalendarApplicationTests] - No active profile set, falling back to 1 default profile: "default"
+2025-08-05 10:09:07 INFO  [CalendarApplicationTests] - Started CalendarApplicationTests in 6.117 seconds (process running for 7.757)
+2025-08-05 10:38:00 INFO  [CalendarApplicationTests] - Starting CalendarApplicationTests using Java 21.0.7 with PID 19568 (started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-08-05 10:38:00 INFO  [CalendarApplicationTests] - No active profile set, falling back to 1 default profile: "default"
+2025-08-05 10:38:05 INFO  [CalendarApplicationTests] - Started CalendarApplicationTests in 5.789 seconds (process running for 7.395)
+2025-08-05 11:03:56 INFO  [CalendarApplicationTests] - Starting CalendarApplicationTests using Java 21.0.7 with PID 9872 (started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-08-05 11:03:56 INFO  [CalendarApplicationTests] - No active profile set, falling back to 1 default profile: "default"
+2025-08-05 11:04:02 INFO  [CalendarApplicationTests] - Started CalendarApplicationTests in 6.059 seconds (process running for 8.002)
+2025-08-05 14:15:54 INFO  [CalendarApplicationTests] - Starting CalendarApplicationTests using Java 21.0.7 with PID 8220 (started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-08-05 14:15:54 INFO  [CalendarApplicationTests] - The following 1 profile is active: "local"
+2025-08-05 14:16:00 INFO  [CalendarApplicationTests] - Started CalendarApplicationTests in 6.388 seconds (process running for 8.056)
+2025-08-05 14:20:41 INFO  [CalendarApplicationTests] - Starting CalendarApplicationTests using Java 21.0.7 with PID 21144 (started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-08-05 14:20:41 INFO  [CalendarApplicationTests] - The following 1 profile is active: "local"
+2025-08-05 14:20:48 INFO  [CalendarApplicationTests] - Started CalendarApplicationTests in 7.126 seconds (process running for 8.929)
+2025-08-05 14:36:27 INFO  [CalendarApplicationTests] - Starting CalendarApplicationTests using Java 21.0.7 with PID 19904 (started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-08-05 14:36:27 INFO  [CalendarApplicationTests] - The following 1 profile is active: "dev"
+2025-08-05 14:38:37 INFO  [CalendarApplicationTests] - Starting CalendarApplicationTests using Java 21.0.7 with PID 23352 (started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-08-05 14:38:37 INFO  [CalendarApplicationTests] - The following 1 profile is active: "dev"
+2025-08-05 14:46:38 INFO  [CalendarApplicationTests] - Starting CalendarApplicationTests using Java 21.0.7 with PID 5012 (started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-08-05 14:46:38 INFO  [CalendarApplicationTests] - The following 1 profile is active: "prod"
+2025-08-05 14:46:45 INFO  [CalendarApplicationTests] - Started CalendarApplicationTests in 7.941 seconds (process running for 9.603)
+2025-08-05 15:05:22 INFO  [CalendarApplicationTests] - Starting CalendarApplicationTests using Java 21.0.7 with PID 9304 (started by Class02 in C:\dgg\spring_boot\pjt_intellij\calendar\calendar)
+2025-08-05 15:05:22 INFO  [CalendarApplicationTests] - The following 1 profile is active: "local"
+2025-08-05 15:05:28 INFO  [CalendarApplicationTests] - Started CalendarApplicationTests in 6.079 seconds (process running for 7.793)

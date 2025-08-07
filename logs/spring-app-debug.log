@@ -1,0 +1,214 @@
+2025-07-24 11:22:47 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-24 11:23:10 DEBUG [HomeController] - DEBUG: home()
+2025-07-24 13:40:01 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-24 13:41:18 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-24 13:41:21 DEBUG [HomeController] - DEBUG: home()
+2025-07-24 13:41:25 DEBUG [HomeController] - DEBUG: home()
+2025-07-24 13:41:30 DEBUG [selectMemberById] - ==>  Preparing: SELECT * FROM USER_MEMBER WHERE ID = ?
+2025-07-24 13:41:30 DEBUG [selectMemberById] - ==> Parameters: TEST(String)
+2025-07-24 13:41:30 DEBUG [selectMemberById] - <==      Total: 1
+2025-07-24 13:41:32 DEBUG [selectMemberById] - ==>  Preparing: SELECT * FROM USER_MEMBER WHERE ID = ?
+2025-07-24 13:41:32 DEBUG [selectMemberById] - ==> Parameters: TEST(String)
+2025-07-24 13:41:32 DEBUG [selectMemberById] - <==      Total: 1
+2025-07-24 13:44:19 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-24 13:44:22 DEBUG [HomeController] - DEBUG: home()
+2025-07-24 13:44:31 DEBUG [selectMemberById] - ==>  Preparing: SELECT * FROM USER_MEMBER WHERE ID = ?
+2025-07-24 13:44:31 DEBUG [selectMemberById] - ==> Parameters: TEST(String)
+2025-07-24 13:44:31 DEBUG [selectMemberById] - <==      Total: 1
+2025-07-24 13:44:35 DEBUG [selectMemberById] - ==>  Preparing: SELECT * FROM USER_MEMBER WHERE ID = ?
+2025-07-24 13:44:35 DEBUG [selectMemberById] - ==> Parameters: TEST(String)
+2025-07-24 13:44:35 DEBUG [selectMemberById] - <==      Total: 1
+2025-07-24 13:47:15 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-24 13:47:18 DEBUG [HomeController] - DEBUG: home()
+2025-07-24 13:47:21 DEBUG [selectMemberById] - ==>  Preparing: SELECT * FROM USER_MEMBER WHERE ID = ?
+2025-07-24 13:47:21 DEBUG [selectMemberById] - ==> Parameters: TEST(String)
+2025-07-24 13:47:22 DEBUG [selectMemberById] - <==      Total: 1
+2025-07-24 14:05:36 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-24 14:05:54 DEBUG [HomeController] - DEBUG: home()
+2025-07-24 14:05:58 DEBUG [selectMemberById] - ==>  Preparing: SELECT * FROM USER_MEMBER WHERE ID = ?
+2025-07-24 14:05:58 DEBUG [selectMemberById] - ==> Parameters: TEST(String)
+2025-07-24 14:05:58 DEBUG [selectMemberById] - <==      Total: 1
+2025-07-24 14:13:18 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-24 14:13:22 DEBUG [HomeController] - DEBUG: home()
+2025-07-24 14:13:27 DEBUG [MemberMapper] - Cache Hit Ratio [com.office.calendar.member.mapper.MemberMapper]: 0.0
+2025-07-24 14:13:28 DEBUG [selectMemberById] - ==>  Preparing: SELECT * FROM USER_MEMBER WHERE ID = ?
+2025-07-24 14:13:28 DEBUG [selectMemberById] - ==> Parameters: TEST(String)
+2025-07-24 14:13:28 DEBUG [selectMemberById] - <==      Total: 1
+2025-07-24 16:08:19 DEBUG [CalendarApplicationTests] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-24 16:09:29 DEBUG [CalendarApplicationTests] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-24 16:09:40 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-24 16:09:51 DEBUG [HomeController] - DEBUG: home()
+2025-07-24 16:19:47 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-24 16:20:25 DEBUG [HomeController] - DEBUG: home()
+2025-07-24 16:21:49 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-24 17:05:11 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-24 17:05:16 DEBUG [HomeController] - DEBUG: home()
+2025-07-24 17:05:29 DEBUG [MemberMapper] - Cache Hit Ratio [com.office.calendar.member.mapper.MemberMapper]: 0.0
+2025-07-24 17:05:29 DEBUG [selectMemberById] - ==>  Preparing: SELECT * FROM USER_MEMBER WHERE ID = ?
+2025-07-24 17:05:29 DEBUG [selectMemberById] - ==> Parameters: TEST(String)
+2025-07-24 17:05:29 DEBUG [selectMemberById] - <==      Total: 1
+2025-07-25 10:40:42 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-25 10:42:20 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-25 10:47:50 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-25 10:49:49 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-28 11:57:34 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-28 11:57:51 DEBUG [HomeController] - DEBUG: home()
+2025-07-28 11:58:34 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-28 11:58:52 DEBUG [HomeController] - DEBUG: home()
+2025-07-28 11:58:52 DEBUG [HomeController] - DEBUG: home()
+2025-07-28 11:58:53 DEBUG [HomeController] - DEBUG: home()
+2025-07-28 12:00:58 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-28 12:05:25 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-28 12:06:44 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-28 12:06:50 DEBUG [HomeController] - DEBUG: home()
+2025-07-28 12:10:07 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-28 12:15:20 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-28 12:16:36 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-28 12:16:49 DEBUG [HomeController] - DEBUG: home()
+2025-07-28 12:19:08 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-28 12:19:14 DEBUG [HomeController] - DEBUG: home()
+2025-07-28 12:19:51 DEBUG [HomeController] - DEBUG: home()
+2025-07-28 14:54:20 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-28 14:54:32 DEBUG [HomeController] - DEBUG: home()
+2025-07-30 11:21:08 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-30 11:21:12 DEBUG [HomeController] - DEBUG: home()
+2025-07-30 15:14:20 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-31 09:39:25 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-31 09:39:40 DEBUG [HomeController] - DEBUG: home()
+2025-07-31 09:39:43 DEBUG [HomeController] - DEBUG: home()
+2025-07-31 10:02:59 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-31 10:04:13 DEBUG [HomeController] - DEBUG: home()
+2025-07-31 10:04:54 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-31 10:10:12 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-31 10:14:01 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-31 10:15:08 DEBUG [HomeController] - DEBUG: home()
+2025-07-31 10:15:24 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-31 10:15:46 DEBUG [HomeController] - DEBUG: home()
+2025-07-31 10:31:52 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-31 10:38:14 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-31 10:42:01 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-31 10:42:24 DEBUG [HomeController] - DEBUG: home()
+2025-07-31 10:43:05 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-31 10:43:11 DEBUG [HomeController] - DEBUG: home()
+2025-07-31 10:43:21 DEBUG [HomeController] - DEBUG: home()
+2025-07-31 10:45:34 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-31 10:46:12 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-31 10:46:17 DEBUG [HomeController] - DEBUG: home()
+2025-07-31 10:46:24 DEBUG [HomeController] - DEBUG: home()
+2025-07-31 10:48:35 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-31 10:48:42 DEBUG [HomeController] - DEBUG: home()
+2025-07-31 10:48:50 DEBUG [HomeController] - DEBUG: home()
+2025-07-31 10:58:04 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-31 11:02:08 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-31 11:03:16 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-31 11:05:01 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-31 11:08:31 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-31 11:21:51 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-31 11:22:27 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-31 11:22:50 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-31 11:23:26 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-31 11:45:14 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-31 11:51:34 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-31 11:51:34 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-31 11:51:38 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-31 11:52:27 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-31 11:53:03 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-31 11:55:02 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-31 13:44:59 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-31 13:45:39 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-31 13:46:29 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-31 13:47:57 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-31 13:50:31 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-31 14:12:04 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-31 14:12:53 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-31 14:15:02 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-31 14:16:41 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-31 14:19:57 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-31 14:20:26 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-31 14:33:34 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-31 14:35:30 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-31 14:37:28 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-31 14:37:58 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-31 14:41:06 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-31 14:41:30 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-31 14:45:21 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-31 14:47:07 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-31 14:59:03 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-31 15:07:03 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-31 15:09:20 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-31 15:47:13 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-31 15:47:43 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-31 15:48:05 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-31 16:02:34 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-31 16:03:32 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-31 16:15:45 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-31 16:20:19 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-31 16:21:28 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-08-01 10:47:32 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-08-01 10:48:23 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-08-01 10:49:14 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-08-01 11:40:47 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-08-01 11:40:59 DEBUG [HomeController] - DEBUG: home()
+2025-08-01 11:45:21 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-08-01 11:48:07 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-08-01 11:54:21 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-08-01 11:55:14 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-08-01 11:58:22 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-08-01 12:06:11 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-08-01 12:07:35 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-08-01 12:09:19 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-08-01 12:20:25 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-08-01 13:35:48 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-08-01 13:36:07 DEBUG [HomeController] - DEBUG: home()
+2025-08-01 13:37:50 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-08-01 13:40:43 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-08-01 13:58:41 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-08-01 13:59:32 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-08-01 14:02:13 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-08-01 14:04:54 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-08-01 14:07:43 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-08-01 14:09:11 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-08-01 14:09:24 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-08-01 14:15:27 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-08-01 14:45:40 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-08-01 14:48:40 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-08-01 14:52:09 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-08-04 10:03:59 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-08-04 10:04:24 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-08-04 10:04:41 DEBUG [HomeController] - DEBUG: home()
+2025-08-04 10:09:41 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-08-04 10:10:25 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-08-04 10:46:00 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-08-04 10:47:00 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-08-04 10:52:24 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-08-04 10:54:05 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-08-04 10:55:28 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-08-04 10:56:18 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-08-04 10:59:27 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-08-04 11:00:19 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-08-04 11:00:45 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-08-04 11:01:12 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-08-04 11:01:55 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-08-04 11:04:07 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-08-04 11:06:19 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-08-04 11:07:50 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-08-04 11:19:32 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-08-04 11:20:28 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-08-04 11:21:47 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-08-04 11:22:14 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-08-04 11:36:33 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-08-04 12:10:00 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-08-04 12:12:17 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-08-04 12:12:27 DEBUG [CalendarApplication] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-08-05 09:46:59 DEBUG [CalendarApplicationTests] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-08-05 09:54:07 DEBUG [CalendarApplicationTests] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-08-05 09:56:21 DEBUG [CalendarApplicationTests] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-08-05 10:09:01 DEBUG [CalendarApplicationTests] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-08-05 10:38:00 DEBUG [CalendarApplicationTests] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-08-05 11:03:56 DEBUG [CalendarApplicationTests] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-08-05 14:15:54 DEBUG [CalendarApplicationTests] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-08-05 14:20:41 DEBUG [CalendarApplicationTests] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-08-05 14:36:27 DEBUG [CalendarApplicationTests] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-08-05 14:38:37 DEBUG [CalendarApplicationTests] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-08-05 14:46:38 DEBUG [CalendarApplicationTests] - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-08-05 15:05:22 DEBUG [CalendarApplicationTests] - Running with Spring Boot v3.5.3, Spring v6.2.8
