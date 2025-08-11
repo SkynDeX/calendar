@@ -65,7 +65,7 @@ SELECT *
 
 
 SELECT *
-FROM PLAN;
+FROM plan;
 
 ;
 DESC PLAN;
